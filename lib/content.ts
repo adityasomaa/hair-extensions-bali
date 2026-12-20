@@ -20,7 +20,7 @@ export const brand = {
   hours: "Mon — Sun · 11:00 – 19:00 WITA",
   hoursOpens: "11:00",
   hoursCloses: "19:00",
-  priceRange: "IDR 2,250,000 – 9,600,000",
+  priceRange: "IDR 2,250,000 – 11,000,000",
   amenities: [
     "On-site parking",
     "Restroom available",
@@ -128,8 +128,6 @@ export type Service = {
     validUntil: string;
     rows: { label: string; amountIDR: number }[];
   };
-  /** Premium grade priced by length (keratin glue premium) */
-  premiumLengths?: { label: string; amountIDR: number }[];
   /** Maintenance / service menu (remove, reposition, new glue, …).
    *  `ours` = price with hair bought from us, `outside` = outside hair. */
   maintenance?: {
@@ -202,12 +200,6 @@ export const services: Service[] = [
       { label: "Double 150 g", amountIDR: 6_500_000 },
       { label: "Double 200 g", amountIDR: 8_200_000 },
     ],
-    premiumLengths: [
-      { label: "Premium 40 cm", amountIDR: 5_000_000 },
-      { label: "Premium 50 cm", amountIDR: 6_000_000 },
-      { label: "Premium 60 cm", amountIDR: 7_000_000 },
-      { label: "Premium 70 cm", amountIDR: 8_000_000 },
-    ],
     maintenance: {
       rows: [
         { label: "Remove (per strand)", ours: "4,000", outside: "8,000" },
@@ -223,7 +215,7 @@ export const services: Service[] = [
     },
     highlights: ["Seamless blend", "Heat-stylable", "Very natural look"],
     materials: [
-      "100% real human hair (single / double / premium drawn)",
+      "100% real human hair (single / double drawn)",
       "Pre-tipped keratin protein bond (food-grade, salon-standard)",
       "Heat-fusion connector tool",
     ],
@@ -362,7 +354,6 @@ export const services: Service[] = [
     prices: [
       { label: "Single Drawn", amountIDR: 3_500_000 },
       { label: "Double Drawn", amountIDR: 4_500_000 },
-      { label: "Weft Premium", amountIDR: 5_500_000 },
     ],
     unit: "per 100 g",
     minPurchase: "Min. 50 g, double drawn only (2,250,000 IDR) · free install from 100 g, otherwise 400,000 IDR",
@@ -561,6 +552,20 @@ export const services: Service[] = [
     },
   },
 ];
+
+/** Loose hair sold by weight, from the studio's Price List 2026. Not a
+ *  fitting method, so it lives outside `services` (no detail page). */
+export const bulkHair = {
+  name: "Bulk Hair",
+  description:
+    "Loose 100% real human hair, sold by weight, with no bonds, rings or wefts attached.",
+  minPurchase: "Minimum purchase 100 g",
+  rows: [
+    { weight: "100 g", single: 3_000_000, double: 4_000_000 },
+    { weight: "200 g", single: 5_600_000, double: 7_600_000 },
+    { weight: "300 g", single: 7_500_000, double: 11_000_000 },
+  ],
+};
 
 export function serviceBySlug(slug: string): Service | undefined {
   return services.find((s) => s.slug === slug);

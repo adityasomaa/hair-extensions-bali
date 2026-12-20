@@ -36,6 +36,7 @@ import {
   faqs,
   heroVideoDisplay,
   formatIDR,
+  bulkHair,
 } from "@/lib/content";
 
 // Map icon names (string in content.ts) → lucide-react component
@@ -135,7 +136,22 @@ function buildJsonLd(reviews: { rating: number; quote: string; name: string }[])
           price: s.prices[0]?.amountIDR,
           unitText: s.unit,
         },
-      })),
+      })).concat({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: `${bulkHair.name} (loose, by weight)`,
+          description: bulkHair.description,
+        },
+        priceCurrency: "IDR",
+        price: bulkHair.rows[0].single,
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          priceCurrency: "IDR",
+          price: bulkHair.rows[0].single,
+          unitText: "per 100 g",
+        },
+      }),
       amenityFeature: brand.amenities.map((a) => ({
         "@type": "LocationFeatureSpecification",
         name: a,
