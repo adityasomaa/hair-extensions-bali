@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { ArrowRight, Check, MessageCircle, X } from "lucide-react";
 import { ScrollReveal, ScrollStagger } from "@/components/animations-gsap";
-import { brand, services, formatIDR } from "@/lib/content";
+import { brand, services, bulkHair, formatIDR } from "@/lib/content";
 
 export const metadata = {
   title: "Hair Extensions Bali Prices — Keratin, Nano Ring, Weft, Halo Hair",
   description:
-    "Published prices for all five methods: Keratin Bond, Nano Ring, Weft, Halo Hair and Clip-In, from IDR 3,500,000 per 100 g of 100% real human hair.",
+    "Published prices for all five methods: Keratin Bond, Nano Ring, Weft, Halo Hair and Clip-In, from IDR 3,500,000 per 100 g of 100% real human hair. Loose bulk hair by weight from IDR 3,000,000.",
   alternates: { canonical: "/products" },
 };
 
@@ -96,6 +96,50 @@ export default function ProductsPage() {
               </Link>
             ))}
           </ScrollStagger>
+
+          {/* Bulk hair — sold by weight, not fitted, so it has no detail page. */}
+          <ScrollReveal className="mt-6">
+            <div className="grid gap-8 rounded-sm border border-white/10 bg-[#0e0b09] p-7 md:grid-cols-12 md:p-10">
+              <div className="md:col-span-5">
+                <p className="text-[11px] uppercase tracking-[0.28em] text-[#ffb6c1]">
+                  By weight
+                </p>
+                <h2 className="mt-3 font-serif text-2xl text-[#f6e9ec] md:text-3xl">
+                  {bulkHair.name}
+                </h2>
+                <p className="mt-4 text-sm leading-relaxed text-[#b5a3a8]">
+                  {bulkHair.description}
+                </p>
+                <p className="mt-4 text-[10px] uppercase tracking-[0.2em] text-[#ab9aa1]">
+                  {bulkHair.minPurchase}
+                </p>
+              </div>
+              <div className="md:col-span-7">
+                <table className="w-full border-collapse text-sm">
+                  <thead>
+                    <tr className="border-b border-white/15 text-left text-[10px] uppercase tracking-[0.18em] text-[#ab9aa1]">
+                      <th className="py-3 pr-2 font-normal">Weight</th>
+                      <th className="px-2 py-3 text-right font-normal">Single drawn</th>
+                      <th className="py-3 pl-2 text-right font-normal">Double drawn</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {bulkHair.rows.map((r) => (
+                      <tr key={r.weight} className="border-b border-white/[0.07]">
+                        <td className="whitespace-nowrap py-4 pr-2 text-[#b5a3a8]">{r.weight}</td>
+                        <td className="whitespace-nowrap px-2 py-4 text-right font-serif text-sm text-[#f6e9ec] md:text-base">
+                          {formatIDR(r.single)}
+                        </td>
+                        <td className="whitespace-nowrap py-4 pl-2 text-right font-serif text-sm text-[#f6e9ec] md:text-base">
+                          {formatIDR(r.double)}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </ScrollReveal>
 
           {/* Comparison table — the whole range side by side, so a client can
               answer "which one works on my hair?" without opening six pages. */}

@@ -301,30 +301,6 @@ export default async function ServiceDetailPage({
                       </div>
                     )}
 
-                    {service.premiumLengths && (
-                      <div className="mt-6 border-t border-white/10 pt-5">
-                        <p className="text-[11px] uppercase tracking-[0.28em] text-[#ffb6c1]">
-                          Premium · by length
-                        </p>
-                        <ul className="mt-4 space-y-2.5">
-                          {service.premiumLengths.map((p) => (
-                            <li
-                              key={p.label}
-                              className="flex items-baseline justify-between gap-3"
-                            >
-                              <span className="text-sm text-[#b5a3a8]">{p.label}</span>
-                              <span className="font-serif text-base text-[#f6e9ec]">
-                                {formatIDR(p.amountIDR)}
-                              </span>
-                            </li>
-                          ))}
-                        </ul>
-                        <p className="mt-3 text-[10px] uppercase tracking-[0.2em] text-[#ab9aa1]">
-                          No discount on premium lengths
-                        </p>
-                      </div>
-                    )}
-
                     <dl className="mt-7 space-y-5 border-t border-white/10 pt-5 text-sm">
                       <div>
                         <dt className="flex items-center gap-2 text-[10px] uppercase tracking-[0.22em] text-[#ab9aa1]">

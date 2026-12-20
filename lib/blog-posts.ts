@@ -75,7 +75,7 @@ const pricingPost: BlogPost = {
     },
     {
       kind: "paragraph",
-      text: "Larger sets cost less per gram — e.g. Nano Ring single drawn 200 g at IDR 5,800,000, and Weft double drawn 300 g at IDR 9,600,000. The smallest purchase is 50 g of double drawn hair at IDR 2,250,000, with an installation fee because install is only free from 100 g. Premium keratin glue is priced by length: IDR 5,000,000 (40 cm) up to IDR 8,000,000 (70 cm) per 100 g, no discount. Weft Premium runs IDR 5,500,000.",
+      text: "Larger sets cost less per gram — e.g. Nano Ring single drawn 200 g at IDR 5,800,000, and Weft double drawn 300 g at IDR 9,600,000. The smallest purchase is 50 g of double drawn hair at IDR 2,250,000, with an installation fee because install is only free from 100 g. Loose bulk hair is also sold by weight, from IDR 3,000,000 per 100 g (single drawn).",
     },
 
     { kind: "heading", level: 2, text: "What's actually included" },
@@ -330,7 +330,7 @@ const extensionsVsWigsPost: BlogPost = {
       items: [
         `Entry hair extensions (100 g, single drawn, installed): from ${idr(3_500_000)} on every method`,
         `Entry human-hair wig (basic lace-front, ~30 cm): from IDR 1,500,000`,
-        `Premium hair extensions (keratin glue premium 70 cm, 100 g, installed): up to ${idr(8_000_000)}`,
+        `Larger sets (weft double drawn 300 g, installed): ${idr(9_600_000)}`,
         "Premium human-hair wig (HD lace, ~50 cm, custom-coloured): IDR 5,000,000 – 8,000,000+",
         "Maintenance: extensions need repositioning visit (~ IDR 500,000) every 2 – 4 months. Wigs need home wash + occasional restyling, no salon visit.",
       ],
