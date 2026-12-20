@@ -20,7 +20,7 @@ export const brand = {
   hours: "Mon — Sun · 11:00 – 19:00 WITA",
   hoursOpens: "11:00",
   hoursCloses: "19:00",
-  priceRange: "IDR 2,800,000 – 8,000,000",
+  priceRange: "IDR 2,250,000 – 9,600,000",
   amenities: [
     "On-site parking",
     "Restroom available",
@@ -61,13 +61,13 @@ export const shopFeatures = [
     icon: "Store",
     title: "Bali's largest hair extension shop",
     body:
-      "100+ shades on display in our Kerobokan hair shop. Our stock is wavy texture. Single drawn, double drawn, premium Remy hair, and Indonesian-sourced human hair — all 100% real, sourced for natural movement and longevity. Always Indonesian hair in stock, alongside international grades.",
+      "100+ shades on display in our Kerobokan hair shop. Our stock is wavy and curly. Single drawn, double drawn, premium Remy hair, and Indonesian-sourced human hair — all 100% real, sourced for natural movement and longevity. Always Indonesian hair in stock, alongside international grades.",
   },
   {
     icon: "Scissors",
     title: "Straight hair is made to order",
     body:
-      "Because our stock is wavy, a straight set is straightened for you with a keratin treatment: 200,000 IDR per 100 g, paid in full upfront. Allow three days for the process. We can finish it in a single day if you are short on time, but the hair must not be washed for three days afterwards.",
+      "Because our stock is wavy and curly, a straight set is straightened for you with a keratin treatment: 200,000 IDR per 100 g, paid in full upfront. Allow three days for the process. We can finish it in a single day if you are short on time, but the hair must not be washed for three days afterwards.",
   },
   {
     icon: "Boxes",
@@ -91,7 +91,7 @@ export const shopFeatures = [
     icon: "BadgeCheck",
     title: "Fair pricing, transparent rates",
     body:
-      "Every price published upfront on our website — no hidden costs, no \"DM for price\" games. International-grade human hair at a fraction of what you'd pay in Sydney, London, or Singapore, with full installation included and ongoing maintenance support.",
+      "Every price published upfront on our website — no hidden costs, no \"DM for price\" games. International-grade human hair at a fraction of what you'd pay in Sydney, London, or Singapore, with free installation from 100 g and ongoing maintenance support.",
   },
 ];
 
@@ -119,7 +119,7 @@ export type Service = {
   prices: { label: string; amountIDR: number }[];
   unit: string;
   minPurchase?: string;
-  /** Bundle promo pricing (e.g. "Single 150 g" at a package rate) */
+  /** Price by weight from the studio's price list (e.g. "Single 150 g") */
   promoBundles?: { label: string; amountIDR: number }[];
   /** Time-limited promo, hidden once `validUntil` has passed (checked at build) */
   limitedPromo?: {
@@ -193,13 +193,14 @@ export const services: Service[] = [
       { label: "Double Drawn", amountIDR: 4_500_000 },
     ],
     unit: "per 100 g",
-    minPurchase: "Min. buy 1 tag (20 pcs ±10 g) · install 4,000 IDR/strand",
+    minPurchase: "Min. 50 g, double drawn only (2,250,000 IDR) · free install from 100 g, otherwise 6,000 IDR/strand",
     promoBundles: [
       { label: "Single 100 g", amountIDR: 3_500_000 },
-      { label: "Single 200 g", amountIDR: 4_800_000 },
+      { label: "Single 150 g", amountIDR: 4_900_000 },
+      { label: "Single 200 g", amountIDR: 6_200_000 },
       { label: "Double 100 g", amountIDR: 4_500_000 },
-      { label: "Double 150 g", amountIDR: 5_800_000 },
-      { label: "Double 200 g", amountIDR: 6_800_000 },
+      { label: "Double 150 g", amountIDR: 6_500_000 },
+      { label: "Double 200 g", amountIDR: 8_200_000 },
     ],
     premiumLengths: [
       { label: "Premium 40 cm", amountIDR: 5_000_000 },
@@ -212,10 +213,11 @@ export const services: Service[] = [
         { label: "Remove (per strand)", ours: "4,000", outside: "8,000" },
         { label: "Install (per strand)", ours: "6,000", outside: "10,000" },
         { label: "New glue (per strand)", ours: "6,000", outside: "8,000" },
+        { label: "1-day express (per strand)", ours: "20,000", outside: "30,000" },
       ],
       notes: [
         "Minimum service 50 strands",
-        "Standard turnaround 2 days · 1-day express 20,000 IDR/strand",
+        "Standard turnaround 2 days",
         "No warranty for installations using glue not provided by us",
       ],
     },
@@ -284,14 +286,14 @@ export const services: Service[] = [
       { label: "Double Drawn", amountIDR: 4_500_000 },
     ],
     unit: "per 100 g",
-    minPurchase: "Min. buy 1 tag (50 pcs ±53 g) · free install",
+    minPurchase: "Min. 50 g, double drawn only (2,250,000 IDR) · free install from 100 g, otherwise 5,000 IDR/strand",
     promoBundles: [
-      { label: "Single 100 g", amountIDR: 2_800_000 },
-      { label: "Single 150 g", amountIDR: 4_000_000 },
-      { label: "Single 200 g", amountIDR: 5_000_000 },
-      { label: "Double 100 g", amountIDR: 3_500_000 },
-      { label: "Double 150 g", amountIDR: 4_800_000 },
-      { label: "Double 200 g", amountIDR: 5_800_000 },
+      { label: "Single 100 g", amountIDR: 3_500_000 },
+      { label: "Single 150 g", amountIDR: 4_800_000 },
+      { label: "Single 200 g", amountIDR: 5_800_000 },
+      { label: "Double 100 g", amountIDR: 4_500_000 },
+      { label: "Double 150 g", amountIDR: 5_800_000 },
+      { label: "Double 200 g", amountIDR: 6_800_000 },
     ],
     maintenance: {
       rows: [
@@ -363,14 +365,14 @@ export const services: Service[] = [
       { label: "Weft Premium", amountIDR: 5_500_000 },
     ],
     unit: "per 100 g",
-    minPurchase: "Min. buy 50 g · free install",
+    minPurchase: "Min. 50 g, double drawn only (2,250,000 IDR) · free install from 100 g, otherwise 400,000 IDR",
     promoBundles: [
       { label: "Single 100 g", amountIDR: 3_500_000 },
-      { label: "Single 150 g", amountIDR: 4_800_000 },
-      { label: "Single 200 g", amountIDR: 5_800_000 },
       { label: "Double 100 g", amountIDR: 4_500_000 },
-      { label: "Double 150 g", amountIDR: 6_200_000 },
-      { label: "Double 200 g", amountIDR: 7_200_000 },
+      { label: "Double 150 g", amountIDR: 5_500_000 },
+      { label: "Double 200 g", amountIDR: 6_900_000 },
+      { label: "Double 250 g", amountIDR: 8_300_000 },
+      { label: "Double 300 g", amountIDR: 9_600_000 },
     ],
     // From the studio's Weft Promo story, October 2026.
     limitedPromo: {
@@ -387,11 +389,11 @@ export const services: Service[] = [
     },
     maintenance: {
       rows: [
-        { label: "Reposition 1 row", ours: "400,000" },
-        { label: "Reposition 2 rows", ours: "750,000" },
-        { label: "Reposition 3 rows", ours: "900,000" },
-        { label: "Reposition 4 rows", ours: "1,100,000" },
-        { label: "Reposition 5 rows", ours: "1,150,000" },
+        { label: "Install · 1 row", ours: "400,000" },
+        { label: "Install · 2 rows", ours: "750,000" },
+        { label: "Install · 3 rows", ours: "900,000" },
+        { label: "Install · 4 rows", ours: "1,100,000" },
+        { label: "Install · 5 rows", ours: "1,150,000" },
         { label: "Remove only · 1 row", ours: "200,000" },
         { label: "Remove only · 2–5 rows", ours: "350,000" },
       ],
@@ -457,14 +459,14 @@ export const services: Service[] = [
       { label: "Double Drawn", amountIDR: 4_500_000 },
     ],
     unit: "per 100 g",
-    minPurchase: "Min. buy 50 g · no installation needed",
+    minPurchase: "Min. 50 g, double drawn only (2,250,000 IDR) · no installation needed",
     promoBundles: [
-      { label: "Single 100 g", amountIDR: 2_800_000 },
-      { label: "Single 150 g", amountIDR: 4_000_000 },
-      { label: "Single 200 g", amountIDR: 5_000_000 },
+      { label: "Single 100 g", amountIDR: 3_500_000 },
+      { label: "Single 150 g", amountIDR: 4_800_000 },
+      { label: "Single 200 g", amountIDR: 5_800_000 },
       { label: "Double 100 g", amountIDR: 4_500_000 },
-      { label: "Double 150 g", amountIDR: 6_200_000 },
-      { label: "Double 200 g", amountIDR: 7_200_000 },
+      { label: "Double 150 g", amountIDR: 5_800_000 },
+      { label: "Double 200 g", amountIDR: 6_800_000 },
     ],
     highlights: ["Zero attachment", "On/off in seconds", "Gentlest method"],
     materials: [
@@ -517,14 +519,14 @@ export const services: Service[] = [
       { label: "Double Drawn", amountIDR: 4_500_000 },
     ],
     unit: "per 100 g",
-    minPurchase: "Min. buy 50 g · free install (clips fitted)",
+    minPurchase: "Min. 50 g, double drawn only (2,250,000 IDR) · clips fitted free",
     promoBundles: [
       { label: "Single 100 g", amountIDR: 3_500_000 },
       { label: "Single 150 g", amountIDR: 4_800_000 },
       { label: "Single 200 g", amountIDR: 5_800_000 },
       { label: "Double 100 g", amountIDR: 4_500_000 },
-      { label: "Double 150 g", amountIDR: 6_200_000 },
-      { label: "Double 200 g", amountIDR: 7_200_000 },
+      { label: "Double 150 g", amountIDR: 5_800_000 },
+      { label: "Double 200 g", amountIDR: 6_800_000 },
     ],
     highlights: ["DIY · zero damage", "Wear when needed", "Styling freedom"],
     materials: [
@@ -567,7 +569,7 @@ export function serviceBySlug(slug: string): Service | undefined {
 export const valueProps = [
   {
     title: "100% Real Human Hair",
-    body: "International-grade single, double drawn, and premium hair — sourced for longevity and natural movement. Our stock is wavy texture; straight is straightened to order.",
+    body: "International-grade single, double drawn, and premium hair — sourced for longevity and natural movement. Our stock is wavy and curly; straight is straightened to order.",
   },
   {
     title: "Five Application Methods",

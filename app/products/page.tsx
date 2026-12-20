@@ -6,7 +6,7 @@ import { brand, services, formatIDR } from "@/lib/content";
 export const metadata = {
   title: "Hair Extensions Bali Prices — Keratin, Nano Ring, Weft, Halo Hair",
   description:
-    "Published prices for all five methods: Keratin Bond, Nano Ring, Weft, Halo Hair and Clip-In, from IDR 2,800,000 per 100 g of 100% real human hair.",
+    "Published prices for all five methods: Keratin Bond, Nano Ring, Weft, Halo Hair and Clip-In, from IDR 3,500,000 per 100 g of 100% real human hair.",
   alternates: { canonical: "/products" },
 };
 

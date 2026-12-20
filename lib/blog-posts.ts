@@ -60,7 +60,7 @@ const pricingPost: BlogPost = {
     { kind: "heading", level: 2, text: "Pricing at a glance — five methods, real numbers" },
     {
       kind: "paragraph",
-      text: `At The Hair Extensions Bali (Kerobokan), single drawn is IDR 3,500,000 and double drawn IDR 4,500,000 per 100 grams across methods, installation included. Prices are for wavy stock; straight and curly textures add IDR 200,000 per 100 g.`,
+      text: `At The Hair Extensions Bali (Kerobokan), single drawn is IDR 3,500,000 and double drawn IDR 4,500,000 per 100 grams across methods, with free installation from 100 g. Wavy and curly hair are in stock; straight is made to order for an extra IDR 200,000 per 100 g.`,
     },
     {
       kind: "table",
@@ -75,7 +75,7 @@ const pricingPost: BlogPost = {
     },
     {
       kind: "paragraph",
-      text: "Bundle promos bring the per-gram rate down — e.g. Nano Ring single drawn 100 g at IDR 2,800,000. Premium keratin glue is priced by length: IDR 5,000,000 (40 cm) up to IDR 8,000,000 (70 cm) per 100 g, no discount. Weft Premium runs IDR 5,500,000.",
+      text: "Larger sets cost less per gram — e.g. Nano Ring single drawn 200 g at IDR 5,800,000, and Weft double drawn 300 g at IDR 9,600,000. The smallest purchase is 50 g of double drawn hair at IDR 2,250,000, with an installation fee because install is only free from 100 g. Premium keratin glue is priced by length: IDR 5,000,000 (40 cm) up to IDR 8,000,000 (70 cm) per 100 g, no discount. Weft Premium runs IDR 5,500,000.",
     },
 
     { kind: "heading", level: 2, text: "What's actually included" },
@@ -137,15 +137,15 @@ const pricingPost: BlogPost = {
   faq: [
     {
       q: "What is the cheapest hair extension method in Bali?",
-      a: "At The Hair Extensions Bali, the lowest entry point is the bundle promo: Nano Ring and Halo Hair single drawn 100 g go for IDR 2,800,000 — installation included. Standard rate is IDR 3,500,000 single drawn / IDR 4,500,000 double drawn across methods.",
+      a: "At The Hair Extensions Bali, every method starts at the same rate: IDR 3,500,000 single drawn / IDR 4,500,000 double drawn per 100 g, installation included. The smallest purchase is 50 g of double drawn hair at IDR 2,250,000, plus an installation fee. Promo prices are announced on our Instagram stories.",
     },
     {
       q: "Do prices in Bali include installation?",
-      a: "At reputable shops yes — at ours, every published rate includes the full install. Always confirm in writing before booking elsewhere because some salons quote hair-only.",
+      a: "At reputable shops yes — at ours, installation is free from 100 g of hair. Under 100 g there is an installation fee: IDR 6,000 per strand for keratin, IDR 5,000 per strand for nano ring, IDR 400,000 for weft. Always confirm in writing before booking elsewhere because some salons quote hair-only.",
     },
     {
       q: "How much should I budget for a full head of hair extensions in Bali?",
-      a: "Plan IDR 3 – 5 million for a typical fine-to-medium head (100 – 150 g, single drawn). IDR 6 – 8 million for thick or long hair (200 – 300 g) or for premium Remy grade. Bridal looks with double-drawn weft routinely land in the IDR 7 – 10 million range.",
+      a: "Plan IDR 3.5 – 5 million for a typical fine-to-medium head (100 – 150 g, single drawn). IDR 6 – 9.6 million for thick or long hair (200 – 300 g, double drawn). Bridal looks with double-drawn weft land at IDR 6,900,000 (200 g) to IDR 9,600,000 (300 g).",
     },
   ],
   keywords: [
@@ -296,7 +296,7 @@ const extensionsVsWigsPost: BlogPost = {
         ["Heat-stylable", "Yes (with care)", "Human-hair wigs yes; synthetic no"],
         ["Wind / sport tolerance", "Very high", "Moderate — can shift"],
         ["Reusable", "Hair reusable for 6 – 12 months", "Full wig reusable for 1 – 3 years"],
-        ["Cost (Bali, real human hair)", `From ${idr(1_900_000)} install incl.`, "From IDR 1,500,000 – 8,000,000"],
+        ["Cost (Bali, real human hair)", `From ${idr(3_500_000)} per 100 g, install incl.`, "From IDR 1,500,000 – 8,000,000"],
       ],
     },
 
@@ -328,7 +328,7 @@ const extensionsVsWigsPost: BlogPost = {
     {
       kind: "list",
       items: [
-        `Entry hair extensions (bundle promo, 100 g, single drawn, installed): from ${idr(2_800_000)} on nano ring and halo hair`,
+        `Entry hair extensions (100 g, single drawn, installed): from ${idr(3_500_000)} on every method`,
         `Entry human-hair wig (basic lace-front, ~30 cm): from IDR 1,500,000`,
         `Premium hair extensions (keratin glue premium 70 cm, 100 g, installed): up to ${idr(8_000_000)}`,
         "Premium human-hair wig (HD lace, ~50 cm, custom-coloured): IDR 5,000,000 – 8,000,000+",

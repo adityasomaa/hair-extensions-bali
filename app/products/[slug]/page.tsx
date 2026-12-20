@@ -249,13 +249,16 @@ export default async function ServiceDetailPage({
                       {service.minPurchase ? ` · ${service.minPurchase}` : ""}
                     </p>
                     <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-[#ab9aa1]">
-                      Wavy stock · straight &amp; curly +200,000 IDR/100 g
+                      Wavy &amp; curly in stock · straight +200,000 IDR/100 g
+                    </p>
+                    <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-[#ab9aa1]">
+                      Cash · Indonesian bank transfer · card +3%
                     </p>
 
                     {service.promoBundles && (
                       <div className="mt-6 border-t border-white/10 pt-5">
                         <p className="text-[11px] uppercase tracking-[0.28em] text-[#ffb6c1]">
-                          Bundle promo
+                          Price by weight
                         </p>
                         <ul className="mt-4 space-y-2.5">
                           {service.promoBundles.map((p) => (
