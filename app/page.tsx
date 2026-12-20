@@ -87,7 +87,7 @@ function buildJsonLd(reviews: { rating: number; quote: string; name: string }[])
       logo: `${siteUrl}/icon.png`,
       priceRange: brand.priceRange,
       currenciesAccepted: "IDR",
-      paymentAccepted: "Cash, Bank Transfer, QRIS",
+      paymentAccepted: "Cash, Bank Transfer, QRIS, Credit Card",
       address: {
         "@type": "PostalAddress",
         streetAddress: brand.street,
