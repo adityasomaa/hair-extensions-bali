@@ -1,4 +1,4 @@
-import { brand, faqs, formatIDR, services as methods, shopFeatures, specialisationNotice, type FaqAnswer } from "@/lib/content";
+import { brand, bulkHair, faqs, formatIDR, services as methods, shopFeatures, specialisationNotice, type FaqAnswer } from "@/lib/content";
 import { closingTime, schedule, today } from "./schedule";
 import { services, shop } from "./shop";
 
@@ -18,7 +18,6 @@ const methodText = methods
       `Prices: ${m.prices.map((p) => `${p.label} ${idr(p.amountIDR)}`).join(", ")} ${m.unit}.`,
       m.minPurchase ? `Minimum: ${m.minPurchase}.` : "",
       m.promoBundles?.length ? `Price by weight: ${m.promoBundles.map((p) => `${p.label} ${idr(p.amountIDR)}`).join(", ")}.` : "",
-      m.premiumLengths?.length ? `Premium by length: ${m.premiumLengths.map((p) => `${p.label} ${idr(p.amountIDR)}`).join(", ")}.` : "",
       `Time to fit: ${m.durationLabel}. Lasts: ${m.lasts}.${m.reusable ? ` Hair reusable: ${m.reusable}.` : ""}${m.serviceInterval ? ` Maintenance: ${m.serviceInterval}.` : ""}`,
       m.suitability
         ? `Works on: very short hair ${m.suitability.veryShort ? "yes" : "no"}, shoulder length ${m.suitability.shoulder ? "yes" : "no"}, long hair ${m.suitability.long ? "yes" : "no"}, thin hair ${m.suitability.thin ? "yes" : "no"}.`
@@ -60,6 +59,9 @@ ${shopFeatures.map((f) => `${f.title}: ${f.body}`).join("\n")}
 
 # Methods and prices
 ${methodText}
+
+## ${bulkHair.name}
+${bulkHair.description} ${bulkHair.minPurchase}. Single drawn: ${bulkHair.rows.map((r) => `${r.weight} ${idr(r.single)}`).join(", ")}. Double drawn: ${bulkHair.rows.map((r) => `${r.weight} ${idr(r.double)}`).join(", ")}.
 
 # FAQ
 ${faqs.map((f) => `Q: ${f.q} A: ${faqText(f.a)}`).join("\n")}
