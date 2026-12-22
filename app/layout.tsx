@@ -72,7 +72,7 @@ export default function RootLayout({
       className={`${inter.variable} ${playfair.variable} ${caveat.variable} antialiased`}
     >
       <body className="min-h-screen bg-[#0e0b09] text-[#f6e9ec]">
-        {/* Google tag (gtag.js) — Google Ads conversion tracking. Loaded
+        {/* Google tag (gtag.js) — Google Ads conversions + GA4. Loaded
             via next/script afterInteractive so it never blocks paint. */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-16655338849"
@@ -84,6 +84,7 @@ export default function RootLayout({
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'AW-16655338849');
+            gtag('config', 'G-0TVJQX5Y8W');
           `}
         </Script>
 

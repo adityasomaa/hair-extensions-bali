@@ -35,8 +35,8 @@ export async function generateMetadata({
   if (!s) return { title: `Not found — ${brand.name}` };
   const from = Math.min(...[...s.prices, ...(s.promoBundles ?? [])].map((p) => p.amountIDR));
   return {
-    title: `${s.name.replace(/ Hair$/, "")} Hair Extensions in Bali — Prices`,
-    description: `${s.tagline}. From ${formatIDR(from)} ${s.unit}, 100% real human hair, fitted at our Kerobokan studio near Seminyak and Canggu.`,
+    title: s.seo?.title ?? `${s.name.replace(/ Hair$/, "")} Hair Extensions in Bali — Prices`,
+    description: s.seo?.description ?? `${s.tagline}. From ${formatIDR(from)} ${s.unit}, 100% real human hair, fitted at our Kerobokan studio near Seminyak and Canggu.`,
     alternates: { canonical: `/products/${s.slug}` },
   };
 }

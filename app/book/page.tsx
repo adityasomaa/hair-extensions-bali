@@ -7,9 +7,9 @@ import BookingForm from "@/components/BookingForm";
 import { brand, services } from "@/lib/content";
 
 export const metadata = {
-  title: `Book Hair Extensions in Bali — ${brand.name}`,
+  title: `Book an Appointment — ${brand.name}, Kerobokan`,
   description:
-    "Book your hair extension appointment in Kerobokan, Bali. Send your hair details and we reply on WhatsApp within an hour during studio hours.",
+    "Open daily 11:00 – 19:00 at Jl. Mertanadi No.79, Kerobokan. Send us your hair details and we reply on WhatsApp within an hour during studio hours.",
   alternates: { canonical: "/book" },
 };
 

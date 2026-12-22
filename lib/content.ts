@@ -108,6 +108,8 @@ export const aboutCopy = {
 export type Service = {
   slug: string;
   name: string;
+  /** Overrides the generated search title and description on the detail page. */
+  seo?: { title: string; description: string };
   tagline: string;
   description: string;
   /** Long-form description for the detail page */
@@ -489,6 +491,11 @@ export const services: Service[] = [
   {
     slug: "clip-in",
     name: "Clip-In",
+    seo: {
+      title: "Clip-In Hair Extensions Bali — Human Hair, From IDR 2.25M",
+      description:
+        "Real human hair clip-ins you put in yourself in 15 minutes, no glue or heat. Start with 50 g double drawn at IDR 2,250,000. Free colour match on WhatsApp.",
+    },
     tagline: "On-demand length and volume — no commitment",
     description:
       "Temporary wefts with small clips sewn on. Apply or remove yourself in minutes — perfect for events, photo shoots, or experimenting.",
