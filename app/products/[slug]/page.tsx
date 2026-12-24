@@ -21,6 +21,9 @@ import BeforeAfter from "@/components/BeforeAfter";
 import BeforeAfterPlaceholder from "@/components/BeforeAfterPlaceholder";
 import { brand, services, serviceBySlug, formatIDR } from "@/lib/content";
 
+// Rebuilt hourly so a limitedPromo disappears after its `validUntil` date.
+export const revalidate = 3600;
+
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
 }
