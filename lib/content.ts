@@ -123,7 +123,7 @@ export type Service = {
   minPurchase?: string;
   /** Price by weight from the studio's price list (e.g. "Single 150 g") */
   promoBundles?: { label: string; amountIDR: number }[];
-  /** Time-limited promo, hidden once `validUntil` has passed (checked at build) */
+  /** Time-limited promo, hidden once `validUntil` has passed (checked hourly) */
   limitedPromo?: {
     title: string;
     note: string;
